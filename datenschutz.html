@@ -36,11 +36,15 @@
             Umgebungssuchen verwendet (Suchanfragen enthalten die Koordinaten des Suchmittelpunkts).
             Für die Quests prüft die App auf dem Gerät, ob du beim Bewerten weniger als 200 Meter vom
             Restaurant entfernt bist; gespeichert wird davon nur das Ergebnis dieser Prüfung (ja/nein)
-            an der jeweiligen Bewertung. Deine Koordinaten werden nicht gespeichert und es werden
+            an der jeweiligen Bewertung. Auch für Restaurant-Tipps in Erinnerungen wird dein Standort
+            nur auf dem Gerät ausgewertet (siehe „Benachrichtigungen"). Deine Koordinaten werden nicht gespeichert und es werden
             keine Bewegungsprofile erstellt.</li>
             <li><strong>Quests und Punkte:</strong> Deine aktiven Aufgaben, deren Fortschritt und dein
             Punktestand werden mit deinem Account gespeichert. Die Quests selbst siehst nur du;
             öffentlich ist allein der Punktestand, und das nur mit Nutzernamen (siehe unten).</li>
+            <li><strong>Gerätekennung für Benachrichtigungen:</strong> Nur wenn du Benachrichtigungen
+            erlaubst, speichern wir eine von Apple erzeugte Kennung deines Geräts (siehe
+            „Benachrichtigungen").</li>
             <li><strong>Meldungen:</strong> Wenn du Inhalte meldest, speichern wir die Meldung samt
             deiner Nutzer-ID, um Missbrauch der Meldefunktion vorzubeugen.</li>
         </ul>
@@ -48,7 +52,8 @@
         <h2>Was nicht passiert</h2>
         <ul>
             <li>Keine Werbung, kein Tracking, keine Analyse-SDKs von Drittanbietern.</li>
-            <li>Keine Weitergabe oder kein Verkauf deiner Daten an Dritte.</li>
+            <li>Kein Verkauf deiner Daten und keine Weitergabe an Dritte. Ausgenommen sind die in dieser
+            Erklärung genannten Dienste, die für den Betrieb der App nötig sind.</li>
         </ul>
 
         <h2>Wo die Daten liegen</h2>
@@ -59,6 +64,28 @@
         Nutzungsbedingungen ist und die EU-Standardvertragsklauseln einschließt. Kartendaten und
         Restaurant-Informationen stammen von Apple Maps (Apple Inc.); dabei gelten die
         Datenschutzbestimmungen von Apple.</p>
+
+        <h2>Benachrichtigungen</h2>
+        <p>Benachrichtigungen sind freiwillig. Die App funktioniert auch ohne sie vollständig. Es gibt
+        zwei Arten:</p>
+        <ul>
+            <li><strong>Neue Quests:</strong> Diese Nachrichten verschickt unser Server. Dafür speichern
+            wir zu deinem Account die von Apple erzeugte Gerätekennung (Push-Token), die Spracheinstellung
+            deines Geräts sowie den Zeitpunkt der ersten und der letzten Registrierung. Zugestellt werden
+            die Nachrichten über den Push-Dienst von Apple (Apple Inc.). Apple erhält dafür die
+            Gerätekennung und den Text der Nachricht, zum Beispiel „Ramen bewerten", und kann diese Daten
+            auch außerhalb der EU verarbeiten.</li>
+            <li><strong>Erinnerungen ans Bewerten:</strong> Diese plant die App direkt auf deinem Gerät.
+            Ob du sie eingeschaltet hast und wann sie erscheinen, erfahren wir nicht. Für Tipps aus der
+            Nähe vergleicht die App deinen Standort auf dem Gerät mit den bewerteten Restaurants. Dein
+            Standort wird dafür nicht übertragen. Die App ruft aber die Bewertungen einzelner Restaurants
+            in deiner Umgebung von unserem Server ab.</li>
+        </ul>
+        <p>Rechtsgrundlage ist deine <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO), die du
+        mit dem Erlauben der Benachrichtigungen erteilst. Du kannst sie jederzeit widerrufen: Die
+        Erinnerungen schaltest du im Profil aus, alle Benachrichtigungen in den iPhone-Einstellungen
+        unter „Mitteilungen". Die Gerätekennung löschen wir, wenn du dich in der App abmeldest, deinen
+        Account löschst oder Apple sie als ungültig meldet, sowie jederzeit auf Anfrage per E-Mail.</p>
 
         <h2>Nutzername und Rangliste</h2>
         <p>Für die Rangliste kannst du einen <strong>Nutzernamen</strong> wählen. Er ist freiwillig: Ohne
@@ -109,7 +136,7 @@
         Datenschutz-Aufsichtsbehörde. Wende dich dazu einfach an die oben genannte E-Mail-Adresse.</p>
 
         <footer>
-            <p>Stand: September 2026 · <a href="index.html">Zurück zur Übersicht</a></p>
+            <p>Stand: Dezember 2026 · <a href="index.html">Zurück zur Übersicht</a></p>
         </footer>
     </main>
 </body>
